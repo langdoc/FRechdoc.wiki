@@ -1,5 +1,3 @@
-# ELAN Tiers
-
 This page documents the ELAN tier structures used by our projects. Adherance to these structures is necessary to use the [annotation engine scripts](Engine.md) which automatically tokenize and add morphosyntactic annotations.
 
 ## ELAN Linguistic Types

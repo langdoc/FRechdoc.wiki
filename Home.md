@@ -1,1 +1,1 @@
-Welcome to the FRechdoc wiki!
+Someone please write or copy paste here an introductory text.

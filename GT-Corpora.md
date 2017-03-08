@@ -16,3 +16,5 @@ Linking corpus data to multimedia stored at TLA
 ## Access
 
 The Giellatekno corpus repositories are divided in a free part (for texts in the public domain that we can redistribute freely) and a bound part (for texts that can be shared only upon agreement).
+
+Some corpora are also available in this [repository](https://repo.clarino.uib.no/xmlui/handle/11509/100). It is worth noting that these are very large XML files (more than a gigabyte with Northern Saami), and at least to me it is bit unclear what is the most efficient and intended way to use them.

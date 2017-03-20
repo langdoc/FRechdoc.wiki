@@ -6,7 +6,7 @@ First it is necessary to get the repository from SVN. Actually I'm not sure if t
 
     svn co https://victorio.uit.no/langtech/trunk main --username <username>
 
-Then the following software can be installed with Homebrew (I changed used to admin while doing so):
+Then the following software can be installed with Homebrew (I changed user to admin while doing so):
 
     brew install autoconf
     brew install automake

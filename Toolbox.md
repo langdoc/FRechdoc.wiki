@@ -23,4 +23,4 @@ ELAN-->Toolbox-->ELAN
 ## See also
 
 * ELAN [Transcription conventions|Transcription.html]
-* Giellatekno's [tag sets for Kildin Sámi|http://giellatekno.uit.no/doc/lang/sjd/docu-grammartags.eng.html]
+* Giellatekno's [tag sets for Kildin Sámi](http://giellatekno.uit.no/doc/lang/sjd/docu-grammartags.eng.html)

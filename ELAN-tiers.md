@@ -31,7 +31,7 @@ Definitions and specifications are unsolved for the following types:
 
 |Name  |Stereotype          |Purpose|Note|
 |-----:|:-------------------|:------|----|
-|langT |symbolic ??         |for lang-tier to indicate language(s) being used in the corresponding utterance|lang indication can potential occur relevant for an utterance/sentence and word| 
+|langT |symbolic ??         |for lang-tier to indicate language(s) being used in the corresponding utterance|lang indication can potential occur relevant for an utterance/sentence and word. one aspect of this is that lang will probably be populated automatically. and it will remain somewhat rough, real language tagging with our data goes already to the questions of code-switching and code-mixing annotation models| 
 |synthT|symbolic ??         |for synth-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts| |
 
 There are some types which are present in some files, but should be removed:

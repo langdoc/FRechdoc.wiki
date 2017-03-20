@@ -13,6 +13,7 @@ Mandatory types:
 |lemmaT   |symbolic subdivision|for lemma-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts|
 |posT     |symbolic subdivision|for pos-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts|
 |morphT   |symbolic subdivision|for morph-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts|
+|noteT   |symbolic association|directly under reference tier, contains notes which are related to the specific segment under the current reference|
 
 Additional types can be used for project specific uses. Examples for additional types are:
 
@@ -30,11 +31,17 @@ Definitions and specifications are unsolved for the following types:
 
 |Name  |Stereotype          |Purpose|Note|
 |-----:|:-------------------|:------|----|
-|noteT |symbolic association|for tiers adding notes to a given parent tier, overall time-aligned copy of the parent-tier|can be non-tier specific?|
 |langT |symbolic ??         |for lang-tier to indicate language(s) being used in the corresponding utterance|lang indication can potential occur relevant for an utterance/sentence and word| 
 |synthT|symbolic ??         |for synth-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts| |
 
-##ELAN Tiers and Tier Hierarchy
+There are some types which are present in some files, but should be removed:
+
+|Name  |Stereotype          |Purpose|Note|
+|-----:|:-------------------|:------|----|
+|note(part)T|symbolic association|to contain notes for parts|as parts are probably automatically detected to some degree, there is little reason to have manual notes under them this way|
+|note(word)T|symbolic association|to contain word level notes|as tokenization is done automatically, it is not possible to store manual notes directly under a word|
+
+## ELAN Tiers and Tier Hierarchy
 
 Minimally required for each speaker:
 

@@ -63,29 +63,29 @@ I just took this from binaries as compiling was somehow problematic.
 
 This is also just few binaries.
 
-   http://web.stanford.edu/~laurik/.book2software/
-   gunzip -c bin.tar.gz | tar xopf -
-   echo 'export PATH="/Users/niko/langtech/xfst/bin:$PATH"' >> ~/.bash_profile
+    http://web.stanford.edu/~laurik/.book2software/
+    gunzip -c bin.tar.gz | tar xopf -
+    echo 'export PATH="/Users/niko/langtech/xfst/bin:$PATH"' >> ~/.bash_profile
      
 ## Building a language
 
 In this point we get into actual language building. I had some issues with GIELLA_CORE and GIELLA_SHARED variables here.
 
-   cd langtech/main/giella-core/
-   ./autogen.sh 
-   ./configure
-   make
-   echo 'export GIELLA_CORE=/Users/niko/langtech/main/giella-core' >> ~/.bash_profile
+    cd langtech/main/giella-core/
+    ./autogen.sh 
+    ./configure
+    make
+    echo 'export GIELLA_CORE=/Users/niko/langtech/main/giella-core' >> ~/.bash_profile
    
-   cd langtech/main/giella-shared/
-   ./autogen.sh 
-   ./configure
-   make
-   echo 'export GIELLA_SHARED=/Users/niko/langtech/main/giella-shared' >> ~/.bash_profile
+    cd langtech/main/giella-shared/
+    ./autogen.sh 
+    ./configure
+    make
+    echo 'export GIELLA_SHARED=/Users/niko/langtech/main/giella-shared' >> ~/.bash_profile
 
-   cd langtech/main/langs/kpv
-   ./autogen.sh -l
-   ./configure --with-hfst --enable-syntax --enable-tokenisers --enable-morpher --with-saxon=/Users/niko/langtech/saxon-he-9.4.0.7.jar.zip
+    cd langtech/main/langs/kpv
+    ./autogen.sh -l
+    ./configure --with-hfst --enable-syntax --enable-tokenisers --enable-morpher --with-saxon=/Users/niko/langtech/saxon-he-9.4.0.7.jar.zip
    
 And then I also had to add into file `/Users/niko/langtech/hfst/bin/hfst-twolc` lines `/Users/niko/langtech/hfst/bin/htwolcpre1`, as it was pointing to `/opt/osx/htwolcpre1` etc. Otherwise the `make` failed right in the beginning with phonology.
 

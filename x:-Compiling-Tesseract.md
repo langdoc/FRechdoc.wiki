@@ -1,0 +1,1 @@
+I will copy here good instruction how to train the language model, it is complex, but maybe things have changed lately. OCRicola is another that needs to be covered.

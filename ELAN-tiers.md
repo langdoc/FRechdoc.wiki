@@ -95,6 +95,23 @@ Template files (in ELAN .etf format):
     - IKDP template (including only annotation tiers and linguistic types relevant for IKDP
 
 
+## Example for session naming convention, as used for Pite Saami data
+
+- all sessions begin with iso-code (sje)
+- this is followed by the full date of the original recording (or transcription if no recording is available) in YYYYMMDD format
+    - 0000 is used to represent the day and month if these are not known
+- if multiple sessions exist for the same date, then they are given an additional identifier directly after the data, usually a single letter starting with _a_ and increasing alphabetically
+- to further distinguish a session, or help simplify identification of the content/source/etc, additional descriptors can be appended using a dash (-) after the above
+- only ASCII letters, numbers, dash (-) and underline (_) are used
+    - no white space characters allowed
+- Examples:
+    - sje19140000-ruong1982a
+    - sje19290000-qvigstad1929c-15-2
+    - sje19440830a
+    - sje20140919
+    - sje20150329a
+
+
 ## Unsolved questions and other things to do
 
 - To add orig-convention to places where it is needed

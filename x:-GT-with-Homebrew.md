@@ -85,7 +85,7 @@ In this point we get into actual language building. I had some issues with GIELL
 
     cd langtech/main/langs/kpv
     ./autogen.sh -l
-    ./configure --with-hfst --enable-syntax --enable-tokenisers --enable-morpher --with-saxon=/Users/niko/langtech/saxon-he-9.4.0.7.jar.zip
+    ./configure --with-hfst --enable-syntax --enable-tokenisers --enable-morpher --with-saxon=/Users/niko/langtech/saxon-he-9.4.0.7.jar
    
 And then I also had to add into file `/Users/niko/langtech/hfst/bin/hfst-twolc` lines `/Users/niko/langtech/hfst/bin/htwolcpre1`, as it was pointing to `/opt/osx/htwolcpre1` etc. Otherwise the `make` failed right in the beginning with phonology.
 

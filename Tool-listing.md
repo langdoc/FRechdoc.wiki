@@ -1,17 +1,5 @@
 ### Tools
 
-#### ELAN
-
-Used in transcriptions, see the [documentation](https://langdoc.github.io/FRechdoc/elan.html).
-
-#### LAMUS 2
-
-We have been testing this and it seems to be very usable.
-
-#### OCRicola / Tesseract
-
-Used in OCR tasks.
-
 #### bib2bib
 
 Note: Google around for some links. This tool can be used to extract a portion of a bibliography into a new bibtex file. This can be convenient, for example, in order to share a subset of a large bibliography with someone. Or the main bibliography can contain some problems which make different tools choke into it, but the small subset one needs for whatever smaller use can still be perfectly formatted. Of course all changes have to be done to the main bibliography, but this subset can be recreated just before whatever work in hand is compiled.
@@ -42,3 +30,21 @@ A tool for automatically matching sentence pairs in translated texts.
 
 - Aligning Eric Vászolyi's transcriptions and translations
 - Aligning Eliel Lagercrantz’ transcriptions and translations (sje and sms)
+
+#### ELAN
+
+Used in transcriptions, see the [documentation](https://langdoc.github.io/FRechdoc/elan.html).
+
+#### LAMUS 2
+
+We have been testing this and it seems to be very usable.
+
+#### OCRicola / Tesseract
+
+Used in OCR tasks.
+
+#### PySceneDetect
+
+[PySceneDetect](https://github.com/Breakthrough/PySceneDetect) looks like an useful tool to differentiate scene changes in video files.
+
+Could be used to detect scenes from TV programs in minority languages or to distinguish scenes or event changes from language documentation materials.

@@ -2,6 +2,7 @@ At times some tiers are added into ELAN files just to be used in one study by on
 
 ## Niko Partanen
 
+    description_start_izva_sibilants
     study: izva_sibilants
     documentation: http://nikopartanen.github.io/izva_sibilants
     prefix: sib@
@@ -9,4 +10,5 @@ At times some tiers are added into ELAN files just to be used in one study by on
     type_name: sibT
     constraints: Included_In
     time_alignable: TRUE
+    description_end
     

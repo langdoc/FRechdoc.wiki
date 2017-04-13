@@ -8,4 +8,4 @@ At times some tiers are added into ELAN files just to be used in one study by on
     parent_prefix: orth@
     type_name: sibT
     constraints: Included_In
-    time_alignable: TRUE
+    time_alignable: true

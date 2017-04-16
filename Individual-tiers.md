@@ -7,7 +7,7 @@ Main idea here is that **it has to be possible to understand every tier in ELAN 
     study: izva_sibilants
     documentation: http://nikopartanen.github.io/izva_sibilants
     prefix: sib@
-    parent_prefix: orth@
+    parent_prefix: ref@
     type_name: sibT
     constraints: Included_In
     time_alignable: true

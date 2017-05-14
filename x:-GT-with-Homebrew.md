@@ -6,7 +6,7 @@ First it is necessary to get the repository from SVN. Actually I'm not sure if t
 
     svn co https://victorio.uit.no/langtech/trunk main --username <username>
 
-Then the following software can be installed with Homebrew (I changed user to admin while doing so):
+Then the following software can be installed with Homebrew:
 
     brew install autoconf
     brew install automake
@@ -90,4 +90,4 @@ In this point we get into actual language building. I had some issues with GIELL
    
 And then I also had to add into file `/Users/niko/langtech/hfst/bin/hfst-twolc` lines `/Users/niko/langtech/hfst/bin/htwolcpre1`, as it was pointing to `/opt/osx/htwolcpre1` etc. Otherwise the `make` failed right in the beginning with phonology.
 
-Anyway after this it all works fine! Besides adding new languages though, but that is another story.
+Anyway after this it all works fine!

@@ -29,7 +29,7 @@ This needed bit more tweaking:
     echo 'export PATH="/usr/local/opt/icu4c/bin:$PATH"' >> ~/.bash_profile
     echo 'export PATH="/usr/local/opt/icu4c/sbin:$PATH"' >> ~/.bash_profile
     
-Then following Python packages were installed (I had pip installed already):
+Then following Python packages were installed:
     
     pip install --user beautifulsoup4
     pip install --user unittest2

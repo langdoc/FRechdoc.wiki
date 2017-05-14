@@ -1,6 +1,6 @@
 ## Setting up GT infrastructure on Mac with Homebrew
 
-For normal instructions how to set up Giellatekno infrastructure, please refer to their good instructions with MacPorts [here](http://giellatekno.uit.no/doc/infra/GettingStarted.html) and [here](http://giellatekno.uit.no/doc/infra/GettingStartedOnTheMac.html). If you don't care about whether you use MacPorts or Homebrew, and even more if this questions has absolutely no significance to you, then following the official instructions is a very good idea.
+For normal instructions how to set up Giellatekno infrastructure, please refer to their good instructions with MacPorts [here](http://giellatekno.uit.no/doc/infra/GettingStarted.html) and [here](http://giellatekno.uit.no/doc/infra/GettingStartedOnTheMac.html). If you don't care about whether you use MacPorts or Homebrew, then following the official instructions with MacPorts is maybe a good idea.
 
 First it is necessary to get the repository from SVN. Actually I'm not sure if this part even needs the username, but if want to contribute it is probably good to get it anyway.
 

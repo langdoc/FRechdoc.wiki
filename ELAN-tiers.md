@@ -105,8 +105,8 @@ Template files (in ELAN .etf format):
 - only ASCII letters, numbers, dash (-) and underline (_) are used
     - no white space characters allowed
 - Examples:
-    - sje19140000-ruong1982a
-    - sje19290000-qvigstad1929c-15-2
+    - sje19140000a-ruong1982a
+    - sje19290000a-qvigstad1929c-15-2
     - sje19440830a
     - sje20140919
     - sje20150329a

@@ -1,0 +1,1 @@
+Note: I will try to train one of [these models](https://github.com/tyiannak/pyAudioAnalysis/wiki/5.-Segmentation) from our ELAN files.

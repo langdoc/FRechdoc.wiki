@@ -1,0 +1,1 @@
+We will try with these [instructions](https://github.com/tyiannak/pyAudioAnalysis/wiki/5.-Segmentation).

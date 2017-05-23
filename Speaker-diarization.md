@@ -1,4 +1,4 @@
-**Note: Unfinished text! Niko Partanen keeps the rights to publish this as part of an article later, but comments and edits will be acknowledged. Please contact Niko Partanen before doing major changes.***
+**Note: Unfinished text! Niko Partanen keeps the rights to publish this as part of an article later, but comments and edits will be acknowledged. Please contact Niko Partanen before doing major changes.**
 
 Speaker diarization refers to the task where different speakers are detected from one another on the recording. It is connected to segmentation, and somehow these tasks must be done hand in hand. I'm no expert in it though, but it seems obvious that good speaker diarization would be very useful.
 

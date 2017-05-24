@@ -61,8 +61,8 @@ done
 
 So in principle one just runs:
 
-  bash sox_and_aeneas.sh
-  python merge_eaf.py
+    bash sox_and_aeneas.sh
+    python merge_eaf.py
 
 So the first cuts from the files those seconds and applies the forced alignment into this, and later script accesses the folder song1, populated by the first script.
 

@@ -1,0 +1,9 @@
+At times the languages take extremely long to be compiled, and this is one useful change that speeds it up (recommended by Jack Rueter 24.2.2016 for Skolt Saami):
+
+    ./configure --with-hfst --enable-reversed-intersect
+
+I'm thinking that useful configuration for us is something like:
+
+    ./configure --enable-syntax --with-hfst --enable-spellers --enable-dicts --enable-twostep-intersect
+
+With the `--enable-reversed-intersect` in case things are too slow.

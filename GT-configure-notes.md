@@ -4,6 +4,6 @@ At times the languages take extremely long to be compiled, and this is one usefu
 
 I'm thinking that useful configuration for us is something like one below, although I don't know if we need all of these, probably no:
 
-    ./configure --enable-syntax --with-hfst --enable-spellers --enable-dicts --enable-twostep-intersect
+    ./configure --enable-syntax --with-hfst --enable-twostep-intersect
 
-With the `--enable-reversed-intersect` in case things are too slow.
+With the `--enable-reversed-intersect` in case things are too slow. There were also options ` --enable-spellers --enable-dicts`, but I test it now without those.

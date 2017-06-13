@@ -2,7 +2,7 @@ At times the languages take extremely long to be compiled, and this is one usefu
 
     ./configure --with-hfst --enable-reversed-intersect
 
-I'm thinking that useful configuration for us is something like:
+I'm thinking that useful configuration for us is something like one below, although I don't know if we need all of these, probably no:
 
     ./configure --enable-syntax --with-hfst --enable-spellers --enable-dicts --enable-twostep-intersect
 

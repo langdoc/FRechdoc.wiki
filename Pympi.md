@@ -19,7 +19,7 @@ It seems to me that indeed the old Praat automatic segmenting may be better than
     # Here we give the Praat file
     # Здесь надо дать Praat файль 
     
-    praat_file = pympi.TextGrid(file_path="/Volumes/langdoc/langs/kpv/kpv_izva20160622-04/kpv_izva20160622-04-b16.TextGrid")
+    praat_file = pympi.TextGrid(file_path="kpv_izva20160622-04-b16.TextGrid")
     segment_file = praat_file.to_eaf()
     
     elan_file = pympi.Elan.Eaf(file_path=None, author='Niko Partanen')
@@ -60,12 +60,12 @@ It seems to me that indeed the old Praat automatic segmenting may be better than
     # Media file
     # Медиа файль
     
-    elan_file.add_linked_file('/Volumes/langdoc/langs/kpv/kpv_izva20160622-04/kpv_izva20160622-04-b16.wav')
+    elan_file.add_linked_file('kpv_izva20160622-04.wav')
     
     # Here we write the file
     # Сохранямся файль
     
-    elan_file.to_file(file_path="/Users/niko/Desktop/kpv_izva20160622-04-test2.eaf")
+    elan_file.to_file(file_path="kpv_izva20160622-04.eaf")
 
 The result looks like this:
 

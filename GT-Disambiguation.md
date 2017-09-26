@@ -82,7 +82,7 @@ We get:
 Much better! We can also see that the output format is somewhat different, but this should not be a problem.
 
      echo " Бун лун, дона ёртъяс да тӧдсаяс." \
-     | hfst-tokenize --giella-cg tools/preprocess/tokeniser-disamb-gt-desc.pmhfst \
+     | hfst-tokenize --giella-cg tools/tokenisers/tokeniser-disamb-gt-desc.pmhfst \
      | vislcg3 -g src/syntax/disambiguation.cg3
 
 This produces:

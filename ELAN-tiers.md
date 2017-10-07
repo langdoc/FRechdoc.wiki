@@ -118,3 +118,4 @@ Template files (in ELAN .etf format):
 - To come up with some solution to resolve note-tiers
 - Ref tier pattern: .0024?
 - Translation-tiers where ‘lang’ is replaced with specific language (eng=english, deu=deutsch -- use ISO-codes?); can have multiple derivations. Should we shift to Glottocodes in some point?
+- If we have a situation that for some reason a file contains a tier that just makes no sense, but we have to live with it, maybe there should be some convention to tag a linguistic type as non-standard? I added into one file now a type called: words-ipaTnst, just because the file comes from an old project and has IPA-transcriptions which are not under the ref tier. They could be put there, but I remember there were some reasons that made it very difficult to move nicely.

@@ -82,7 +82,8 @@ These tiers are created automatically by the annotation engine with the result t
 ## Screenshot to illustrate this visually
 - this screenshot shows what the tier hierarchy can look like for a single speaker (as implemented in the Pite Saami projects)
 
-[[https://github.com/langdoc/FRechdoc/blob/master/images/ELAN-hierarchy-sje.png[alt=hierarchy screenshot]]
+[[https://github.com/langdoc/FRechdoc/blob/master/images/ELAN-hierarchy-sje.png|alt=hierarchy screenshot]]
+
 
 ## ELAN Tier Template Files for Download
 

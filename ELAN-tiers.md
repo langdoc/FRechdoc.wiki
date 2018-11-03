@@ -79,6 +79,12 @@ These tiers are created automatically by the annotation engine with the result t
 - Each tier must have participant, uniquely identified after @ in tier name; standard for naming participants can be project-specific
 - These tiers must have a language specified in the attribute: orth, word, lemma, ft-(<…>), note-(<…>)
 
+## Screenshot to illustrate this visually
+- this screenshot shows what the tier hierarchy can look like for a single speaker (as implemented in the Pite Saami projects)
+
+![](FRechdoc/images/ELAN-hierarchy-sje.png)
+
+
 ## ELAN Tier Template Files for Download
 
 Template files (in ELAN .etf format):

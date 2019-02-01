@@ -34,7 +34,7 @@ Definitions and specifications are unsolved for the following types:
 |langT |symbolic ??         |for lang-tier; this indicates the language(s) being used in the corresponding syntactic unit|Ideally, this could trigger which set of lang-tech tools to use, but the reality, especially for spoken, endangered languages, is that it is really messy because switching can and often does take place at a variety of syntactic levels (from morpheme-level such as nonce-borrowings with L1-morphology, to phrases, to utterances, to entire stretches of discourse). On the other hand, lang could also probably be populated automatically. Ultimately it will remain somewhat rough, as real language tagging in our data depends on our approach to code-switching and code-mixing annotation models| 
 |synthT|symbolic ??         |for synth-tiers, overall equally-spaced, time-aligned copy of the word-tier, but able to be divided into multiple equal parts| |
 
-There are some types which are present in some files, but should be removed:
+There are some types which are present in some files, but should be removed once a better solution is found:
 
 |Name  |Stereotype          |Purpose|Note|
 |-----:|:-------------------|:------|----|
@@ -55,7 +55,7 @@ Optional for each speaker:
 |Level|Name    |Parent Tier|Linguistic Type|Purpose|
 |----:|--------|-----------|--------------:|:------|
 |-2   |ft-(<…>)|orth       | ftT           |free translation of the annotated text; XYZ is replaced with a language code (e.g. eng, rus, etc.); can occur multiple times for multiple lingua francas |
-|-2   |lang    |orth       | langT         |indicates the language being used in an annotated utterance or part of an annotated utterance; the language name is in English; adheres to 'languages'-list of controlled vocabulary |
+|-2   |lang    |orth       | langT         |indicates the language being used in an annotated utterance or part of an annotated utterance; the language name is in English; adheres to 'languages'-list of controlled vocabulary; this has serious practical problems described in the notes on the corresponding type above (langT) |
 
 Optional for any tier or as a root node with its own time-alignment:
 
@@ -75,7 +75,7 @@ These tiers are created automatically by the annotation engine with the result t
 ## General Rules
 
 - all tiers for a given speaker are named using the tier name plus the @ symbol plus an short form referring to the relevant speaker, such as ref@JKW, lemma@JKW
-- Each ref annotation must have content and it has to be unique
+- Each ref annotation should have content and it be unique (typically numbered)
 - Each tier must have participant, uniquely identified after @ in tier name; standard for naming participants can be project-specific
 - These tiers must have a language specified in the attribute: orth, word, lemma, ft-(<…>), note-(<…>)
 

@@ -35,5 +35,5 @@ Then individual languages can be compiled followingly (configure flags depend fr
 cd lang-kpv
 ./autogen.sh
 ./configure --with-hfst --without-xfst --enable-tokenisers
-make
+time make V=1 -j
 ```

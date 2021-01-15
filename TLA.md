@@ -12,10 +12,17 @@ This page documents conventions, standards and relevant workflows used for archi
 
 ## Workflow for Archiving at TLA
 
+Following command can convert MTS file into the format accepted by TLA:
+
+```
+ffmpeg -i 00004.MTS -c:v libx264 -b:v 15M -acodec aac -b:a 192k 00004.mp4
+```
+
 ### Data Standards for Archiving at TLA
 
 - Raw data
 - [Edit decision list](https://en.wikipedia.org/wiki/Edit_decision_list) in a machine readable format
+    - This we can't really provide, but in principle it can be reconstructed up a point from Final Cut Pro XML
 - Catalogue metadata
 - Content metadata
 
